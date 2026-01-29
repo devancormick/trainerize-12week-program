@@ -1,0 +1,224 @@
+{
+  "exercises": [
+    {
+      "id": "squat",
+      "name": "Barbell Back Squat",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings", "Core"],
+      "equipment": "Barbell, Squat Rack",
+      "category": "compound",
+      "video_url": "https://www.youtube.com/watch?v=ultWZbUMPL8",
+      "coaching_cues": [
+        "Brace your core and take a big breath before descending",
+        "Keep your chest tall and elbows pointing down",
+        "Drive your knees out over your toes throughout the movement",
+        "Push the floor away as you stand — think 'spread the floor'"
+      ],
+      "common_mistakes": [
+        "Knees caving inward (valgus collapse)",
+        "Rounding the lower back at the bottom",
+        "Rising onto the toes — keep heels firmly planted",
+        "Leaning too far forward — maintain an upright torso"
+      ],
+      "beginner_alternative": "Goblet Squat",
+      "advanced_variation": "Paused Back Squat (2-sec pause)"
+    },
+    {
+      "id": "deadlift",
+      "name": "Conventional Deadlift",
+      "muscle_groups": ["Hamstrings", "Glutes", "Back", "Core", "Traps"],
+      "equipment": "Barbell",
+      "category": "compound",
+      "video_url": "https://www.youtube.com/watch?v=op9kVnSso6Q",
+      "coaching_cues": [
+        "Hinge at the hips first, then bend the knees to grip the bar",
+        "Keep the bar close — drag it up your shins and thighs",
+        "Lock out hips and knees simultaneously at the top",
+        "Control the descent — don't drop the bar"
+      ],
+      "common_mistakes": [
+        "Rounding the lower back — maintain neutral spine",
+        "Bar drifting away from body",
+        "Jerking the bar off the floor — build tension first",
+        "Hyperextending at lockout"
+      ],
+      "beginner_alternative": "Romanian Deadlift (RDL)",
+      "advanced_variation": "Deficit Deadlift"
+    },
+    {
+      "id": "bench_press",
+      "name": "Barbell Bench Press",
+      "muscle_groups": ["Pectorals", "Anterior Deltoid", "Triceps"],
+      "equipment": "Barbell, Bench",
+      "category": "compound",
+      "video_url": "https://www.youtube.com/watch?v=4Y2ZdHCOXok",
+      "coaching_cues": [
+        "Retract and depress your shoulder blades into the bench",
+        "Grip the bar just outside shoulder width — wrists stacked over elbows",
+        "Touch the bar to your lower chest — don't bounce",
+        "Press the bar in a slight arc back toward the rack"
+      ],
+      "common_mistakes": [
+        "Flaring elbows too wide — keep at 45–60 degrees",
+        "Losing upper back tightness mid-set",
+        "Feet leaving the floor during the press",
+        "Partial reps — achieve full range of motion"
+      ],
+      "beginner_alternative": "Dumbbell Bench Press",
+      "advanced_variation": "Close-Grip Bench Press"
+    },
+    {
+      "id": "pull_up",
+      "name": "Pull-Up",
+      "muscle_groups": ["Latissimus Dorsi", "Biceps", "Rear Deltoid", "Core"],
+      "equipment": "Pull-Up Bar",
+      "category": "compound",
+      "video_url": "https://www.youtube.com/watch?v=eGo4IYlbE5g",
+      "coaching_cues": [
+        "Grip just outside shoulder width — palms facing away",
+        "Initiate the pull by depressing your shoulder blades",
+        "Drive your elbows toward your hips — don't pull with your biceps",
+        "Chin clears the bar at the top — full range counts"
+      ],
+      "common_mistakes": [
+        "Kipping or swinging for momentum",
+        "Not reaching full extension at the bottom",
+        "Shrugging instead of using lat engagement",
+        "Crossing ankles and swinging the lower body"
+      ],
+      "beginner_alternative": "Band-Assisted Pull-Up or Lat Pulldown",
+      "advanced_variation": "Weighted Pull-Up"
+    },
+    {
+      "id": "overhead_press",
+      "name": "Barbell Overhead Press",
+      "muscle_groups": ["Deltoids", "Triceps", "Upper Traps", "Core"],
+      "equipment": "Barbell",
+      "category": "compound",
+      "video_url": "https://www.youtube.com/watch?v=2yjwXTZQDDI",
+      "coaching_cues": [
+        "Grip just outside shoulder width — elbows slightly in front of the bar",
+        "Brace your core and squeeze your glutes to prevent lumbar arching",
+        "Press the bar vertically — move your head back, then forward through",
+        "Shrug at the top to lock out fully"
+      ],
+      "common_mistakes": [
+        "Excessive lower back arch — indicates a weak or unbraced core",
+        "Bar path drifting forward instead of vertical",
+        "Flaring elbows out to 90 degrees",
+        "Not achieving full lockout at the top"
+      ],
+      "beginner_alternative": "Dumbbell Shoulder Press (seated)",
+      "advanced_variation": "Push Press"
+    },
+    {
+      "id": "romanian_deadlift",
+      "name": "Romanian Deadlift (RDL)",
+      "muscle_groups": ["Hamstrings", "Glutes", "Lower Back"],
+      "equipment": "Barbell or Dumbbells",
+      "category": "hinge",
+      "video_url": "https://www.youtube.com/watch?v=JCXUYuzwNrM",
+      "coaching_cues": [
+        "Start standing — hinge at the hips pushing them back",
+        "Keep a slight bend in the knees throughout",
+        "Lower the bar along your legs — feel the hamstring stretch",
+        "Drive your hips forward to return to standing"
+      ],
+      "common_mistakes": [
+        "Squatting the movement instead of hinging",
+        "Rounding the lower back at the bottom",
+        "Not feeling the stretch — reduce the weight",
+        "Going too deep — stop when you feel a strong hamstring pull"
+      ],
+      "beginner_alternative": "Single-Leg Hip Hinge (bodyweight)",
+      "advanced_variation": "Single-Leg RDL"
+    },
+    {
+      "id": "dumbbell_row",
+      "name": "Single-Arm Dumbbell Row",
+      "muscle_groups": ["Latissimus Dorsi", "Rhomboids", "Biceps", "Rear Deltoid"],
+      "equipment": "Dumbbell, Bench",
+      "category": "pull",
+      "video_url": "https://www.youtube.com/watch?v=roCP6wCXPqo",
+      "coaching_cues": [
+        "Place one knee and hand on the bench for support",
+        "Keep your back flat and parallel to the floor",
+        "Drive your elbow back and up — think 'put the dumbbell in your back pocket'",
+        "Lower slowly with full control — 2-3 seconds down"
+      ],
+      "common_mistakes": [
+        "Rotating the torso instead of using the back",
+        "Shrugging the shoulder at the top",
+        "Using too much weight — limits range of motion",
+        "Not achieving full extension at the bottom"
+      ],
+      "beginner_alternative": "Seated Cable Row",
+      "advanced_variation": "Chest-Supported Incline Row"
+    },
+    {
+      "id": "lunges",
+      "name": "Walking Lunges",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings", "Balance"],
+      "equipment": "Bodyweight or Dumbbells",
+      "category": "unilateral",
+      "video_url": "https://www.youtube.com/watch?v=L8fvypPrzzs",
+      "coaching_cues": [
+        "Step forward far enough so your back knee nearly touches the floor",
+        "Keep your front shin vertical — knee over ankle",
+        "Keep your torso upright throughout the movement",
+        "Push through your front heel to drive up and forward"
+      ],
+      "common_mistakes": [
+        "Front knee traveling past the toes — indicates too short a step",
+        "Leaning forward from the hips",
+        "Rushing the movement — control each step",
+        "Back foot turning outward"
+      ],
+      "beginner_alternative": "Stationary Split Squat",
+      "advanced_variation": "Deficit Reverse Lunge"
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "muscle_groups": ["Core", "Anterior Chain", "Shoulders"],
+      "equipment": "None",
+      "category": "core",
+      "video_url": "https://www.youtube.com/watch?v=pSHjTRCQxIw",
+      "coaching_cues": [
+        "Forearms flat, elbows directly under shoulders",
+        "Squeeze your glutes and brace your core like you're about to be punched",
+        "Keep your hips level — don't sag or pike up",
+        "Look at a spot slightly in front of your hands — neutral neck"
+      ],
+      "common_mistakes": [
+        "Hips too high — reduces core engagement",
+        "Hips sagging toward the floor — strains the lower back",
+        "Holding breath — maintain steady breathing throughout",
+        "Relying only on shoulder strength"
+      ],
+      "beginner_alternative": "Knee Plank",
+      "advanced_variation": "RKC Plank or Plank with Shoulder Taps"
+    },
+    {
+      "id": "goblet_squat",
+      "name": "Goblet Squat",
+      "muscle_groups": ["Quadriceps", "Glutes", "Core"],
+      "equipment": "Dumbbell or Kettlebell",
+      "category": "squat",
+      "video_url": "https://www.youtube.com/watch?v=MxsFDhcyFyE",
+      "coaching_cues": [
+        "Hold the dumbbell at chest height — elbows point down",
+        "Feet shoulder-width apart, toes slightly out",
+        "Sit between your heels — aim for full depth",
+        "Use the weight as a counterbalance to stay upright"
+      ],
+      "common_mistakes": [
+        "Heels rising off the floor — needs ankle mobility work",
+        "Torso falling forward — keep the weight close to your chest",
+        "Knees caving inward",
+        "Insufficient depth — break parallel"
+      ],
+      "beginner_alternative": "Bodyweight Squat",
+      "advanced_variation": "Barbell Front Squat"
+    }
+  ]
+}

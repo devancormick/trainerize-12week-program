@@ -1,0 +1,176 @@
+{
+  "program": {
+    "name": "12-Week Total Transformation",
+    "description": "A comprehensive 12-week fitness program designed to build strength, improve body composition, and develop lasting fitness habits. Progressive and structured across four phases.",
+    "duration_weeks": 12,
+    "phases": [
+      {
+        "id": "phase_1",
+        "name": "Foundation",
+        "weeks": [1, 2, 3],
+        "focus": "Movement base, form mastery, habit building",
+        "frequency": "3x/week full body",
+        "intensity": "Light to Moderate (RPE 5-6)",
+        "rest_between_sets": "90-120 seconds"
+      },
+      {
+        "id": "phase_2",
+        "name": "Development",
+        "weeks": [4, 5, 6],
+        "focus": "Volume increase, introduce training splits",
+        "frequency": "4x/week upper/lower split",
+        "intensity": "Moderate (RPE 6-7)",
+        "rest_between_sets": "60-90 seconds"
+      },
+      {
+        "id": "phase_3",
+        "name": "Intensification",
+        "weeks": [7, 8, 9],
+        "focus": "Peak intensity, progressive overload, strength gains",
+        "frequency": "4-5x/week push/pull/legs",
+        "intensity": "High (RPE 7-9)",
+        "rest_between_sets": "60-90 seconds"
+      },
+      {
+        "id": "phase_4",
+        "name": "Performance",
+        "weeks": [10, 11, 12],
+        "focus": "Apply gains, benchmark testing, tapering",
+        "frequency": "4x/week hybrid strength + conditioning",
+        "intensity": "Varied (RPE 6-8)",
+        "rest_between_sets": "45-90 seconds"
+      }
+    ],
+    "weekly_schedule": {
+      "monday": "Primary Lift + Accessory (50-60 min)",
+      "tuesday": "Conditioning / Active Recovery (30-45 min)",
+      "wednesday": "Primary Lift + Core (50-60 min)",
+      "thursday": "Rest or Mobility (20-30 min)",
+      "friday": "Primary Lift + Accessory (50-60 min)",
+      "saturday": "Optional Conditioning (30-40 min)",
+      "sunday": "Rest"
+    }
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "phase_1",
+      "theme": "Getting Started",
+      "workouts": [
+        {
+          "day": "Monday",
+          "name": "Full Body A",
+          "exercises": [
+            { "exercise_id": "goblet_squat", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 3, "reps": "10 each", "rest": "90s" },
+            { "exercise_id": "overhead_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "romanian_deadlift", "sets": 3, "reps": "12", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "30s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "name": "Full Body B",
+          "exercises": [
+            { "exercise_id": "lunges", "sets": 3, "reps": "10 each leg", "rest": "90s" },
+            { "exercise_id": "bench_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "pull_up", "sets": 3, "reps": "5-8", "rest": "90s" },
+            { "exercise_id": "squat", "sets": 3, "reps": "8", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "30s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Friday",
+          "name": "Full Body C",
+          "exercises": [
+            { "exercise_id": "deadlift", "sets": 3, "reps": "6", "rest": "120s" },
+            { "exercise_id": "overhead_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "goblet_squat", "sets": 3, "reps": "12", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 3, "reps": "12 each", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "40s hold", "rest": "60s" }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "phase": "phase_1",
+      "theme": "Building Consistency",
+      "workouts": [
+        {
+          "day": "Monday",
+          "name": "Full Body A",
+          "exercises": [
+            { "exercise_id": "goblet_squat", "sets": 3, "reps": "12", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 3, "reps": "12 each", "rest": "90s" },
+            { "exercise_id": "overhead_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "romanian_deadlift", "sets": 3, "reps": "12", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "40s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "name": "Full Body B",
+          "exercises": [
+            { "exercise_id": "lunges", "sets": 3, "reps": "12 each leg", "rest": "90s" },
+            { "exercise_id": "bench_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "pull_up", "sets": 3, "reps": "6-8", "rest": "90s" },
+            { "exercise_id": "squat", "sets": 3, "reps": "8", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "40s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Friday",
+          "name": "Full Body C",
+          "exercises": [
+            { "exercise_id": "deadlift", "sets": 3, "reps": "6", "rest": "120s" },
+            { "exercise_id": "overhead_press", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "goblet_squat", "sets": 4, "reps": "10", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 4, "reps": "10 each", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "45s hold", "rest": "60s" }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "phase": "phase_1",
+      "theme": "Finishing Strong",
+      "workouts": [
+        {
+          "day": "Monday",
+          "name": "Full Body A",
+          "exercises": [
+            { "exercise_id": "squat", "sets": 4, "reps": "8", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 4, "reps": "10 each", "rest": "90s" },
+            { "exercise_id": "overhead_press", "sets": 3, "reps": "8", "rest": "90s" },
+            { "exercise_id": "romanian_deadlift", "sets": 3, "reps": "10", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "50s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "name": "Full Body B",
+          "exercises": [
+            { "exercise_id": "lunges", "sets": 3, "reps": "12 each leg", "rest": "90s" },
+            { "exercise_id": "bench_press", "sets": 4, "reps": "8", "rest": "90s" },
+            { "exercise_id": "pull_up", "sets": 4, "reps": "6-8", "rest": "90s" },
+            { "exercise_id": "goblet_squat", "sets": 3, "reps": "12", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 3, "reps": "50s hold", "rest": "60s" }
+          ]
+        },
+        {
+          "day": "Friday",
+          "name": "Full Body C",
+          "exercises": [
+            { "exercise_id": "deadlift", "sets": 4, "reps": "5", "rest": "120s" },
+            { "exercise_id": "bench_press", "sets": 3, "reps": "8", "rest": "90s" },
+            { "exercise_id": "squat", "sets": 3, "reps": "8", "rest": "90s" },
+            { "exercise_id": "dumbbell_row", "sets": 3, "reps": "10 each", "rest": "90s" },
+            { "exercise_id": "plank", "sets": 4, "reps": "45s hold", "rest": "60s" }
+          ]
+        }
+      ]
+    }
+  ]
+}
